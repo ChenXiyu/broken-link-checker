@@ -1,3 +1,5 @@
+
+
 # Broken Link Checker
 Broken Link Checker is a tool deployed at AWS and can help you monitor your page protect you from hyper-link failure.
 
@@ -14,6 +16,6 @@ For example, We got a page that referenced an external link like `apple.com`.
 
 ## How to use it?
 * Mutating `deployments/prod/parameters.yml` file to fulfill your requirements.
-    Change the `TagetUrls` to the URL list you are willing to check, multi-value are supported, just separate the list with a comma(`,`).
+    Change the `TargetUrls` to the URL list you are willing to check, multi-value are supported, just separate the list with a comma(`,`).
 * Authenticating to you AWS account(exported `AWS_SESSION_TOKEN`, `AWS_SECRET_ACCESS_KEY`, `AWS_DEFAULT_REGION`, `AWS_ACCESS_KEY_ID` in your terminal).
 * Deploy Broken Link Checker by execute `auto/deploy prod`
